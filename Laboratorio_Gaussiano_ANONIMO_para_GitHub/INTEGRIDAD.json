@@ -1,0 +1,17 @@
+{
+  "edition": "0.1-prototipo",
+  "source_archive": "Archivo de referencia del Laboratorio Gaussiano — 2026-10-27",
+  "source_zip_sha256": "6a65933f24f5e815b439b448336b375adfdb28fb91e92d13647cd6df22b0e451",
+  "unchanged_math_files": {
+    "js/core/exact.js": "d46d5b5b08ab82764193d2aa077922fc8750718ef44a336630453e47e535b3e8",
+    "js/core/graph.js": "307dff85e2775add12b7de6b6e9cd76346181f47bc6fc40fa2668b4788249df8",
+    "js/core/minimax.js": "906ff887584c37204a748011ed918db24abd32c8aa717f2196ec6a50288f5fe9",
+    "js/core/primes.js": "15f4dbac917ea9766d8505fd6bb107215d0c2c5e9845549c149b2a3cb217306d",
+    "js/core/verify.js": "45c8e7312952432b99ee501a0561373bda65f9d0fbf1be4becbd618258e821d8",
+    "js/viz/charts.js": "3cac48d92fd1643e6f9650384fb885e10fbf9928e3e39b372498a3f680980850",
+    "js/viz/figures.js": "dc9f05722cced82887719dcaced75f562dcaa852d52e3d980d10c907ee9dfaa7",
+    "js/viz/plane.js": "e5de17eb0837361a13255b87cf96e432cf1883217ad0910b68f8d15a0b8fb70b",
+    "js/data/export.js": "2bd0267239505191546afd67288c887c9879b3e3d26746d81b37a0afa0ca0ede",
+    "tests/tests.js": "11a023a07d2b9cf1ac386a5892d4b403c7b60169605aa5454aeae28a5326dc8d"
+  }
+}
